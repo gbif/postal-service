@@ -22,7 +22,8 @@ public enum ExchangeType {
   OCCURRENCE("occurrence"),
   REGISTRY("registry"),
   CHECKLIST("checklist"),
-  VOCABULARY("vocabulary"),;
+  VOCABULARY("vocabulary"),
+  DIRECTORY("directory");
 
   private final String value;
 
